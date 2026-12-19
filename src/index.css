@@ -229,9 +229,4 @@
     background: var(--danger-soft);
     border-color: var(--danger-line);
   }
-
-  .alert-danger {
-    background: var(--danger-soft);
-    border-color: var(--danger-line);
-  }
 }
