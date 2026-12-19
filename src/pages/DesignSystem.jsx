@@ -20,7 +20,7 @@ const colors = [
   ["brand", "--brand"],
   ["danger", "--danger"],
   ["warn", "--warn"],
-  ["done", "--done-bg"],
+  ["done-bg", "--done-bg"],
 ];
 
 const typeScale = [
