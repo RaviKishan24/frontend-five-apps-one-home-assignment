@@ -6,7 +6,6 @@ import { daysFromToday, dueLabel } from "../utils";
 
 const clientName = (id) => clients.find((c) => c.id === id)?.name ?? "General";
 
-
 function buildItems() {
   const dated = [
     ...projects
@@ -36,6 +35,7 @@ function buildItems() {
       sub: c.name,
       due: null,
       waitingOn: "us",
+      link: `/clients/${c.id}/call`,
     }));
 
   return [...dated, ...replies].sort((a, b) =>
@@ -54,7 +54,11 @@ function Group({ title, tone, items }) {
       ) : (
         <div className="card overflow-hidden">
           {items.map((item) => (
-            <Link key={item.id} to={`/${item.area}`} className="block hover:bg-surface-2">
+            <Link
+              key={item.id}
+              to={item.link ?? `/${item.area}`}
+              className="block hover:bg-surface-2"
+            >
               <TableRow
                 title={item.title}
                 sub={item.sub}
