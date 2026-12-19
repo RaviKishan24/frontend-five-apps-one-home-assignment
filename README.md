@@ -2,8 +2,7 @@
 
 One app for **Projects**, **Clients**, **Finance**, **Hiring**, and **Sales** — built with React, Vite, Tailwind CSS v4, and React Router. Every screen uses the same design system, so all five areas feel like one product.
 
-- **Repo:** https://github.com/YOUR-USERNAME/YOUR-PART-2-REPO
-- **Live:** https://YOUR-DEPLOYED-URL
+- **Live:** https://frontend-five-apps-one-home-assignm.vercel.app
 
 ## The two screens
 
